@@ -1,0 +1,5 @@
+orderId,customerId,customerName,productName,quantity
+ORD-1,101,Customer 101,iPhone 16,1
+ORD-2,101,Customer 101,AirPods Pro,2
+ORD-3,102,Customer 102,Samsung 29,1
+ORD-4,103,Customer 103,Galaxy Buds,1
